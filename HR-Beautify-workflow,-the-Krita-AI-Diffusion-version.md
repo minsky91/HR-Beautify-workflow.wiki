@@ -17,12 +17,12 @@ The main components (ControlNets, IP Adapters, TD and Postprocessing can all be 
 
 To use the workflow, you’ll need to have the following custom nodes installed (in the order of their importance):
 
-[Fast Groups Bypasser](https://github.com/rgthree/rgthree-comfy) (rgthree)  
-[Tiled Diffusion & VAE for ComfyUI](https://github.com/shiimizu/ComfyUI-TiledDiffusion)  
-[Apply Advanced ControlNet 🛂🅐🅒🅝](https://github.com/Kosinkadink/ComfyUI-Advanced-ControlNet)  
-[Impact Pack](https://github.com/ltdrdata/ComfyUI-Impact-Pack)  
-[Layer Style](https://github.com/chflame163/ComfyUI_LayerStyle)  
-[Image Smart Sharpen](https://github.com/cubiq/ComfyUI_essentials) (ComfyUI essentials) 
+* [Fast Groups Bypasser](https://github.com/rgthree/rgthree-comfy) (rgthree)  
+* [Tiled Diffusion & VAE for ComfyUI](https://github.com/shiimizu/ComfyUI-TiledDiffusion)  
+* [Apply Advanced ControlNet 🛂🅐🅒🅝](https://github.com/Kosinkadink/ComfyUI-Advanced-ControlNet)  
+* [Impact Pack](https://github.com/ltdrdata/ComfyUI-Impact-Pack)  
+* [Layer Style](https://github.com/chflame163/ComfyUI_LayerStyle)  
+* [Image Smart Sharpen](https://github.com/cubiq/ComfyUI_essentials) (ComfyUI essentials) 
 
 This workflow is a special version of the main workflow called ‘HR Beautify ComfyUI workflow (SDXL)’ available [here](https://github.com/minsky91/HR-Beautify-workflow/wiki/HR-Beautify-ComfyUI-workflow). The main workflow has additional functionality as compared to this one, but mostly to compensate for the features Krita and the plugin’s custom workflow environment offer natively, such as styles with LoRas, input and output images, resolution multiplier and layers with their blending modes, for color-matching of the output. 
 
