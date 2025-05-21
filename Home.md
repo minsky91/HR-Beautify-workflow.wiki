@@ -6,11 +6,11 @@ HR Beautify (‘HR’ stands for Hires, or High resolution) is an advanced Comfy
 
 The workflow includes two ControlNets, for the most powerful and flexible img2img guidance, as well as two IP Adapters, to enhance images with style transfer and composition or reference guidance. The ControlNets can be used simultaneously and can assist in processing images of up to **24K** resolution (provided that all Comfy’s cappings on the image size are removed: a LINK to the page with instructions will be soon provided). The IP adapters, on the other hand, are best used at lower-to-mid resolutions (up to 4K). 
 
-The 1st of the ControlNets included (the Advanced version) can use its own control image and mask, while either of the IP Adapters can use its own Style, Reference or Composition image (you will need to unmute and/or expand these nodes before dropping input images into them). Note that mask images influence these components’ output in a different than regular clipping masks way, and they are called attention masks. Union ControlNets are also supported. **(*)**
+The 1st of the ControlNets included (the Advanced version) can use its own control image and mask, while either of the IP Adapters can use its own Style, Reference or Composition image (you will need to unmute and/or expand these nodes before dropping input images into them). Note that mask images influence these components’ output in a different than regular clipping masks way, and they are called attention masks. Union ControlNets are also supported. **(\*)**
 
 For extra refinement power, the Power Lora Loader node is included. With it, you can add a potentially unlimited number of detail or style LoRas (though personally, I only used LCM and Hyper LoRas regularly, to enable corresponding samplers for non-Lightning checkpoints).
 
-The tiling component used for hires refining is Tiled Diffusion (TD). At the time of writing, it is still in the beta testing stage, but I’ve found it to work just fine for all use cases I tried it with. Because of its tiling logic, TD makes it possible to process images of really large sizes **(**)**, and very fast too. Also, due to the sophisticated denoising algorithm which it uses, TD can enhance images without leaving tile seam artefacts that plague output of other tiled upscaling components such as Ultimate SD Upscale, not to mention the additional ‘creative touch’ TD is so famous for. Click HERE to see examples of hires images produced with HR Beautify. 
+The tiling component used for hires refining is Tiled Diffusion (TD). At the time of writing, it is still in the beta testing stage, but I’ve found it to work just fine for all use cases I tried it with. Because of its tiling logic, TD makes it possible to process images of really large sizes **(\*\*)**, and very fast too. Also, due to the sophisticated denoising algorithm which it uses, TD can enhance images without leaving tile seam artefacts that plague output of other tiled upscaling components such as Ultimate SD Upscale, not to mention the additional ‘creative touch’ TD is so famous for. Click HERE to see examples of hires images produced with HR Beautify. 
 
 Note: of the 3 methods supported by TD, I recommend the Mixture of Diffusers one as the default choice, as it’s the most ‘creative’ and least artefact-prone of them all. Textures generated with it may appear slightly softer in comparison though. (If you still see tile seams, increase the tile overlap value.)
 
@@ -23,16 +23,16 @@ In contrast, Resolution multiplier values below 1.0, with the minimum of 0.5, ar
 To use the workflow, you’ll need to have the following custom nodes installed (in the order of their importance):
 
 [Fast Groups Bypasser](https://github.com/rgthree/rgthree-comfy) (rgthree) 
-[Tiled Diffusion & VAE for ComfyUI] (https://github.com/shiimizu/ComfyUI-TiledDiffusion)
-[Power Lora Loader] (https://github.com/rgthree/rgthree-comfy) (rgthree)
-[Apply Advanced ControlNet 🛂🅐🅒🅝] (https://github.com/Kosinkadink/ComfyUI-Advanced-ControlNet)
-[Impact Pack] (https://github.com/ltdrdata/ComfyUI-Impact-Pack)
-[Image Blender] (https://github.com/vault-developer/comfyui-image-blender)
-[Layer Style] (https://github.com/chflame163/ComfyUI_LayerStyle)
-[Image Smart Sharpen] (ComfyUI essentials) (https://github.com/cubiq/ComfyUI_essentials)
-[Image Comparer] (https://github.com/rgthree/rgthree-comfy) (rgthree)
+[Tiled Diffusion & VAE for ComfyUI](https://github.com/shiimizu/ComfyUI-TiledDiffusion)
+[Power Lora Loader](https://github.com/rgthree/rgthree-comfy) (rgthree)
+[Apply Advanced ControlNet 🛂🅐🅒🅝](https://github.com/Kosinkadink/ComfyUI-Advanced-ControlNet)
+[Impact Pack](https://github.com/ltdrdata/ComfyUI-Impact-Pack)
+[Image Blender](https://github.com/vault-developer/comfyui-image-blender)
+[Layer Style](https://github.com/chflame163/ComfyUI_LayerStyle)
+[Image Smart Sharpen](ComfyUI essentials) (https://github.com/cubiq/ComfyUI_essentials)
+[Image Comparer](https://github.com/rgthree/rgthree-comfy) (rgthree)
 
 
-**(*)** Note that having all 4 guidance components (ControlNets & IP Adapters) enabled simultaneously is not a good idea, since this can lead to out-of-memory conditions or affect the output badly, particularly when used with hires images. The most efficient use scenario is to have only 2 of them enabled at once (one ControlNet and one IP Adapter, or two ControlNets), or 3 at most, with low-to-medium image resolutions.  
+**(\*)** Note that having all 4 guidance components (ControlNets & IP Adapters) enabled simultaneously is not a good idea, since this can lead to out-of-memory conditions or affect the output badly, particularly when used with hires images. The most efficient use scenario is to have only 2 of them enabled at once (one ControlNet and one IP Adapter, or two ControlNets), or 3 at most, with low-to-medium image resolutions.  
 
-**(**)** The workflow has been tested and extensively used on a Windows 11 PC equipped with an NVIDIA GeForce RTX 4070 Ti SUPER GPU with 16 GB VRAM. For a setup with a smaller amount of VRAM on the GPU, additional tweaking of the Tiled Diffusion parameters might be necessary, in particular the tile width / height and the tile batch size, to avoid Out of Memory or Allocation on Device failures of the Comfy server.  
+**(\*\*)** The workflow has been tested and extensively used on a Windows 11 PC equipped with an NVIDIA GeForce RTX 4070 Ti SUPER GPU with 16 GB VRAM. For a setup with a smaller amount of VRAM on the GPU, additional tweaking of the Tiled Diffusion parameters might be necessary, in particular the tile width / height and the tile batch size, to avoid Out of Memory or Allocation on Device failures of the Comfy server.  
