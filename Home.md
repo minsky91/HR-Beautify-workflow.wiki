@@ -23,6 +23,7 @@ In contrast, Resolution multiplier values below 1.0, with the minimum of 0.5, ar
 To use the workflow, you’ll need to have the following custom nodes installed (in the order of their importance):
 
 [Fast Groups Bypasser](https://github.com/rgthree/rgthree-comfy) (rgthree)
+
 [Tiled Diffusion & VAE for ComfyUI](https://github.com/shiimizu/ComfyUI-TiledDiffusion)
 
 [Power Lora Loader](https://github.com/rgthree/rgthree-comfy) (rgthree)
