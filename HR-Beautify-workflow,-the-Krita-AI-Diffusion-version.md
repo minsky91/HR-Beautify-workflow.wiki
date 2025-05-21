@@ -24,6 +24,8 @@ To use the workflow, you’ll need to have the following custom nodes installed 
 * [Layer Style](https://github.com/chflame163/ComfyUI_LayerStyle)  
 * [Image Smart Sharpen](https://github.com/cubiq/ComfyUI_essentials) (ComfyUI essentials) 
 
+**Important**: because of these custom nodess’s usage, HR Beautify for Krita AI  will only work with the _custom Comfy server_ (not the internal / managed one thus) under the plugin..
+
 This workflow is a special version of the main workflow called ‘HR Beautify ComfyUI workflow (SDXL)’ available [here](https://github.com/minsky91/HR-Beautify-workflow/wiki/HR-Beautify-ComfyUI-workflow). The main workflow has additional functionality as compared to this one, but mostly to compensate for the features Krita and the plugin’s custom workflow environment offer natively, such as styles with LoRas, input and output images, resolution multiplier and layers with their blending modes, for color-matching of the output. 
 
 **(\*)** Note that having all 4 guidance components (ControlNets & IP Adapters) enabled simultaneously is **not** a good idea, since this can lead to out-of-memory conditions or affect the output badly, particularly when used with hires images. The most efficient use scenario is to have only 2 of them enabled at once (one ControlNet and one IP Adapter, or two ControlNets), or 3 at most, with low-to-medium image resolutions.  
