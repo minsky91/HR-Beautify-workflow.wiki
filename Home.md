@@ -1,4 +1,4 @@
-HR Beautify workflows: (SDXL): refine after upscale and go as high as 24K
+### HR Beautify workflows: (SDXL): refine after upscale and go as high as 24K
 
 On these wiki pages, you will find:
 
