@@ -1,4 +1,3 @@
-# HR Beautify Krita AI custom workflow (SDXL): refine after upscale and go as high as 24K
 
 ![HR Beautify Krita AI workflow screenshot May 2025](https://github.com/user-attachments/assets/ed4502ad-a9d6-4361-85ef-9863d07e713e)
 
