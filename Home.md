@@ -23,8 +23,7 @@ In contrast, Resolution multiplier values below 1.0, with the minimum of 0.5, ar
 To use the workflow, you’ll need to have the following custom nodes installed (in the order of their importance):
 
 [Fast Groups Bypasser](https://github.com/rgthree/rgthree-comfy) (rgthree)
-
-[Tiled Diffusion & VAE for ComfyUI](https://github.com/shiimizu/ComfyUI-TiledDiffusion)
+\n[Tiled Diffusion & VAE for ComfyUI](https://github.com/shiimizu/ComfyUI-TiledDiffusion)
 
 [Power Lora Loader](https://github.com/rgthree/rgthree-comfy) (rgthree)
 
@@ -41,6 +40,6 @@ To use the workflow, you’ll need to have the following custom nodes installed 
 [Image Comparer](https://github.com/rgthree/rgthree-comfy) (rgthree)
 
 
-**(\*)** Note that having all 4 guidance components (ControlNets & IP Adapters) enabled simultaneously is not a good idea, since this can lead to out-of-memory conditions or affect the output badly, particularly when used with hires images. The most efficient use scenario is to have only 2 of them enabled at once (one ControlNet and one IP Adapter, or two ControlNets), or 3 at most, with low-to-medium image resolutions.  
+**(\*)** Note that having all 4 guidance components (ControlNets & IP Adapters) enabled simultaneously is **not** a good idea, since this can lead to out-of-memory conditions or affect the output badly, particularly when used with hires images. The most efficient use scenario is to have only 2 of them enabled at once (one ControlNet and one IP Adapter, or two ControlNets), or 3 at most, with low-to-medium image resolutions.  
 
 **(\*\*)** The workflow has been tested and extensively used on a Windows 11 PC equipped with an NVIDIA GeForce RTX 4070 Ti SUPER GPU with 16 GB VRAM. For a setup with a smaller amount of VRAM on the GPU, additional tweaking of the Tiled Diffusion parameters might be necessary, in particular the tile width / height and the tile batch size, to avoid Out of Memory or Allocation on Device failures of the Comfy server.  
