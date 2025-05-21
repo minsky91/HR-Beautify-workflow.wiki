@@ -1,4 +1,4 @@
-[Fast Groups Bypasser](https://github.com/rgthree/rgthree-comfy)# HR Beautify ComfyUI workflow (SDXL): refine after upscale and go as high as 24K
+# HR Beautify ComfyUI workflow (SDXL): refine after upscale and go as high as 24K
 
 ![HR Beautify Comfy workflow screenshot May 2025](https://github.com/user-attachments/assets/b72387cd-7a87-4838-86f7-b063ebfe999b)
 
