@@ -22,3 +22,4 @@ a 150% zoomed-in fragment (3% pixel area of the image)
 
 **(\*)** The examples were produced on a Windows 11 PC equipped with 2.50 GHz Intel Core 9 185H chip and 32 GB RAM, using SSD storage. The GPU was an NVIDIA GeForce RTX 4070 Ti SUPER with 16 GB VRAM, operated by the Comfy server v0.3.19. No TeaCache or any other accelerator extension has been used. 
 
+![The stage angel - DSXL LCM 0 4 steps 14 dns 0 65 CFG 3 cnet tile 0 38 Kataragi 0 55-0 70-1 0 colorfix 1x Lanczos 2 5x 3840 630s 87 jogq](https://github.com/user-attachments/assets/fd4ed8c0-0a9d-4cca-8da8-258e9c8f42d0)
